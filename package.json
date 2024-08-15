@@ -1,0 +1,12 @@
+{
+  "name": "drivers-license-barcode-decoder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Parse the text decoded from the PDF417 barcode on US and Canadian driver licenses and ID cards into named fields with ISO dates.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
